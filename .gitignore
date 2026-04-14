@@ -1,0 +1,10 @@
+# macOS 系統檔案
+.DS_Store
+**/.DS_Store
+
+# 原始資料（版權書籍 PDF / DJVU，不上傳至公開儲存庫）
+raw/
+
+# Obsidian 工作區設定（本地狀態，無需版控）
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
